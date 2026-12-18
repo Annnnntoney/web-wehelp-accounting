@@ -4,10 +4,10 @@ WeHelp 最後階段前端任務：Accounting 記帳小工具。第二週接上 F
 
 ## 網站
 
-| 環境   | 連結                                             |
-| ------ | ------------------------------------------------ |
-| 線上   | https://wehelp-accounting-iota.vercel.app        |
-| 本機   | http://localhost:3000                            |
+| 環境   | 連結                                                 |
+| ------ | ---------------------------------------------------- |
+| 線上   | https://wehelp-accounting-iota.vercel.app            |
+| 本機   | http://localhost:3000                                |
 | 原始碼 | https://github.com/Annnnntoney/web-wehelp-accounting |
 
 ## 技術
